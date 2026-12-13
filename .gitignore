@@ -1,0 +1,27 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets, training outputs & model checkpoints
+data/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Logs & OS / editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
